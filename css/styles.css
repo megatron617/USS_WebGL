@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #05050a;
+    font-family: sans-serif;
+}
+
+#info {
+    position: absolute;
+    top: 10px;
+    width: 100%;
+    text-align: center;
+    color: #ffffff;
+    z-index: 100;
+    pointer-events: none;
+    text-shadow: 1px 1px 2px black;
+}
+
+canvas {
+    display: block;
+}
